@@ -1,5 +1,6 @@
-.env 
 target_repo/ 
 outputs/ 
 fixes/ 
 __pycache__/ 
+config.bat
+node_modules
